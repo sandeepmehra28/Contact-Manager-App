@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:background="@color/white"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".SignUpActivity">
+    <TextView
+        android:layout_gravity="center"
+        android:paddingStart="40dp"
+        android:paddingEnd="40dp"
+        android:paddingTop="50dp"
+        android:textStyle="bold"
+        android:textSize="27sp"
+        android:layout_width="match_parent"
+        android:layout_height="350dp"
+        android:text="Welcome\nSignUp to Continue"
+        android:textColor="@color/white"
+        android:background="@drawable/top_cover_bg" />
+
+    <com.google.android.material.textfield.TextInputLayout
+        app:boxStrokeColor="#0865CF"
+        app:hintTextColor="#0865CF"
+        android:layout_width="300dp"
+        app:boxCornerRadiusBottomEnd="15sp"
+        app:boxCornerRadiusBottomStart="15sp"
+        app:boxCornerRadiusTopStart="15sp"
+        app:boxCornerRadiusTopEnd="15sp"
+        app:startIconDrawable="@drawable/per_icon_su"
+        android:layout_gravity="center"
+        android:layout_height="wrap_content">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:textColorHint="#0865CF"
+            android:layout_width="match_parent"
+            android:gravity="center"
+            android:id="@+id/etName"
+            android:layout_height="match_parent"
+            android:hint="Enter your name" />
+    </com.google.android.material.textfield.TextInputLayout>
+    <com.google.android.material.textfield.TextInputLayout
+        app:boxStrokeColor="#0865CF"
+        app:hintTextColor="#0865CF"
+        android:layout_width="300dp"
+        app:boxCornerRadiusBottomEnd="15sp"
+        app:boxCornerRadiusBottomStart="15sp"
+        app:boxCornerRadiusTopStart="15sp"
+        app:boxCornerRadiusTopEnd="15sp"
+        android:layout_marginTop="15sp"
+        app:startIconDrawable="@drawable/email_logo_su"
+        android:layout_gravity="center"
+        android:layout_height="wrap_content">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:textColorHint="#0865CF"
+            android:layout_width="match_parent"
+            android:gravity="center"
+            android:id="@+id/etMail"
+            android:layout_height="match_parent"
+            android:hint="Enter your Mail" />
+    </com.google.android.material.textfield.TextInputLayout>
+    <com.google.android.material.textfield.TextInputLayout
+        app:boxStrokeColor="#0865CF"
+        app:hintTextColor="#0865CF"
+        android:layout_width="300dp"
+        android:layout_marginTop="15sp"
+        app:boxCornerRadiusBottomEnd="15sp"
+        app:boxCornerRadiusBottomStart="15sp"
+        app:boxCornerRadiusTopStart="15sp"
+        app:boxCornerRadiusTopEnd="15sp"
+        android:layout_gravity="center"
+        app:startIconDrawable="@drawable/unique_icon_su"
+        android:layout_height="wrap_content">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:textColorHint="#0865CF"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:id="@+id/etUserId"
+            android:hint="Enter unique ID" />
+    </com.google.android.material.textfield.TextInputLayout>
+    <com.google.android.material.textfield.TextInputLayout
+        app:boxStrokeColor="#0865CF"
+        app:hintTextColor="#0865CF"
+        android:layout_width="300dp"
+        app:endIconMode="password_toggle"
+        android:layout_marginTop="15sp"
+        app:boxCornerRadiusBottomEnd="15sp"
+        app:boxCornerRadiusBottomStart="15sp"
+        app:boxCornerRadiusTopStart="15sp"
+        app:boxCornerRadiusTopEnd="15sp"
+        app:startIconDrawable="@drawable/pass_icon_su"
+        android:layout_gravity="center"
+        android:layout_height="wrap_content">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:textColorHint="#0865CF"
+            android:layout_width="match_parent"
+            android:gravity="center"
+            android:id="@+id/etPass"
+            android:layout_height="match_parent"
+            android:hint="Enter your password" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <Button
+        android:layout_marginTop="40dp"
+        android:text="Sign up"
+        android:textColor="@color/white"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:id="@+id/SignBtn"
+        android:backgroundTint="#0865CF"
+        android:layout_gravity="center"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+
+        />
+    <TextView
+        android:id="@+id/RegBtn"
+        android:textSize="15sp"
+        android:layout_marginTop="10dp"
+        android:textColor="@color/black"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="click SIGN IN"
+        />
+</LinearLayout>

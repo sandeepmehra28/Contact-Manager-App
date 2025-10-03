@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <ImageView
+        android:layout_marginTop="30dp"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:layout_gravity="center"
+        android:background="@drawable/right_click_cm"
+        />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="CONTACT ADDED SUCCESSFULLY"
+        android:textSize="17sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:layout_gravity="center"
+        android:gravity="center"
+        />
+        <Button
+            android:id="@+id/OKbtn"
+            android:backgroundTint="#0865CF"
+            android:layout_gravity="center"
+            android:layout_marginTop="30dp"
+            android:layout_width="100dp"
+            android:layout_height="wrap_content"
+            android:text="OK"
+            />
+</LinearLayout>

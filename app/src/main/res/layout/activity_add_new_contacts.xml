@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:id="@+id/main"
+    android:fitsSystemWindows="true"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".AddNewContactsActivity">
+<ImageView
+    android:fitsSystemWindows="true"
+    android:layout_marginTop="40dp"
+    android:layout_gravity="center"
+    android:layout_width="150dp"
+    android:layout_height="150dp"
+    android:background="@drawable/add_contacts_icon"
+    />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Add Contacts"
+        android:textColor="#0865CF"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_gravity="center"
+        android:gravity="center"
+        />
+    <com.google.android.material.textfield.TextInputLayout
+        app:boxCornerRadiusBottomStart="20dp"
+        app:boxCornerRadiusTopEnd="20dp"
+        app:boxCornerRadiusTopStart="20dp"
+        app:boxCornerRadiusBottomEnd="20dp"
+        android:layout_marginTop="30dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        app:boxStrokeColor="#0865CF"
+        app:hintTextColor="#0865CF"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <com.google.android.material.textfield.TextInputEditText
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:textColorHint="#0865CF"
+            android:textColor="#0865CF"
+            android:gravity="center"
+            android:inputType="text"
+            android:id="@+id/NameEditText"
+            android:hint="Enter Name" />
+    </com.google.android.material.textfield.TextInputLayout>
+    <com.google.android.material.textfield.TextInputLayout
+        app:boxCornerRadiusBottomStart="20dp"
+        app:boxCornerRadiusTopEnd="20dp"
+        app:boxCornerRadiusTopStart="20dp"
+        app:boxCornerRadiusBottomEnd="20dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        app:boxStrokeColor="#0865CF"
+        app:hintTextColor="#0865CF"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:textColorHint="#0865CF"
+            android:textColor="#0865CF"
+            android:gravity="center"
+            android:inputType="textEmailAddress"
+            android:id="@+id/EmailEditText"
+            android:hint="Enter Email" />
+    </com.google.android.material.textfield.TextInputLayout>
+    <com.google.android.material.textfield.TextInputLayout
+        app:boxCornerRadiusBottomStart="20dp"
+        app:boxCornerRadiusTopEnd="20dp"
+        app:boxCornerRadiusTopStart="20dp"
+        app:boxCornerRadiusBottomEnd="20dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        app:boxStrokeColor="#0865CF"
+        app:hintTextColor="#0865CF"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:textColorHint="#0865CF"
+            android:textColor="#0865CF"
+            android:gravity="center"
+            android:inputType="number"
+            android:id="@+id/MobileNumberEditText"
+            android:hint="Enter Mobile Number" />
+    </com.google.android.material.textfield.TextInputLayout>
+<Button
+    android:layout_marginTop="60dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="80dp"
+    android:layout_marginEnd="80dp"
+    android:text="ADD"
+    android:backgroundTint="#0865CF"
+    android:textColor="@color/white"
+    android:textStyle="bold"
+    android:textSize="18sp"
+    android:id="@+id/AddBtn"
+    />
+
+</LinearLayout>
